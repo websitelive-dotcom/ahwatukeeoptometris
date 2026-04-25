@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Arizona's Vision Eye Care Center in Phoenix, AZ. Schedule an appointment at 480-706-3937 or visit us at 15215 S 48th St STE 180.">
+    <title>Contact Us | Arizona's Vision Eye Care Center Phoenix</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone"></i> 480-706-3937</span>
+                    <span><i class="fas fa-envelope"></i> drpage@arizonasvision.com</span>
+                    <span><i class="fas fa-clock"></i> Mon-Thu: 9AM-6PM | Fri: 8AM-5PM</span>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/Arizonasvision/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://x.com/AZVisionEyeCare" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/arizonasvision/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.pinterest.com/DrMarkJPageOD" target="_blank" rel="noopener" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    <a href="https://www.youtube.com/@ArizonasVisionPhoenix" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="nav-container">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <div class="logo">
+                        <a href="index.html">
+                            <img src="https://arizonasvision.com/wp-content/uploads/2024/11/Header.svg" alt="Arizona's Vision Eye Care Center">
+                        </a>
+                    </div>
+                    
+                    <nav class="nav-menu" id="navMenu">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About</a>
+                        <a href="index.html#services">Services</a>
+                        <a href="contact.html" class="cta-button active">Contact Us</a>
+                    </nav>
+                    
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Menu">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="service-hero">
+        <div class="container">
+            <h1>Contact Arizona's Vision Eye Care Center</h1>
+            <p>Schedule Your Appointment Today</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-content">
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h2>Send Us a Message</h2>
+                    <p style="margin-bottom: 30px; color: var(--text-light);">Fill out the form below and we'll get back to you as soon as possible.</p>
+                    
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Interest</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service...</option>
+                                <option value="eye-exam">Comprehensive Eye Exam</option>
+                                <option value="dry-eyes">Dry Eyes Treatment</option>
+                                <option value="keratoconus">Keratoconus Specialist</option>
+                                <option value="lasik">LASIK Consultation</option>
+                                <option value="contacts">Contact Lenses</option>
+                                <option value="vsp">VSP Insurance</option>
+                                <option value="optomap">Optomap Imaging</option>
+                                <option value="frames">Prescription Frames</option>
+                                <option value="pediatric">Pediatric Eye Exam</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your eye care needs or questions..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                        
+                        <div id="formMessage" style="margin-top: 20px; display: none; padding: 15px; border-radius: 5px;"></div>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="contact-info-box">
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-details">
+                            <h3>Our Location</h3>
+                            <p>15215 S 48th St STE 180<br>Phoenix, AZ 85044</p>
+                            <a href="https://maps.google.com/?q=15215+S+48th+St+STE+180+Phoenix+AZ+85044" target="_blank" rel="noopener">Get Directions →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-details">
+                            <h3>Phone</h3>
+                            <p><a href="tel:4807063937">480-706-3937</a></p>
+                            <p style="margin-top: 5px; font-size: 0.9rem;">Call us to schedule your appointment</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-details">
+                            <h3>Email</h3>
+                            <p><a href="mailto:drpage@arizonasvision.com">drpage@arizonasvision.com</a></p>
+                            <p style="margin-top: 5px; font-size: 0.9rem;">Send us your questions or concerns</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-details">
+                            <h3>Business Hours</h3>
+                            <p><strong>Monday - Thursday:</strong> 9:00 AM - 6:00 PM</p>
+                            <p><strong>Friday:</strong> 8:00 AM - 5:00 PM</p>
+                            <p><strong>Saturday - Sunday:</strong> Closed</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <div class="info-details">
+                            <h3>Follow Us</h3>
+                            <div class="footer-social" style="margin-top: 15px; justify-content: flex-start;">
+                                <a href="https://www.facebook.com/Arizonasvision/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="https://x.com/AZVisionEyeCare" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="https://www.instagram.com/arizonasvision/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.pinterest.com/DrMarkJPageOD" target="_blank" rel="noopener" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                                <a href="https://www.youtube.com/@ArizonasVisionPhoenix" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Visit Our Office</h2>
+                <p class="section-description">Conveniently located in Phoenix, Arizona. Easy access and plenty of parking available.</p>
+            </div>
+            
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3334.403007836288!2d-111.979856!3d33.308278!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x872b046bba6cdfcf%3A0x80a80998b530e2a!2sArizona&#39;s%20Vision%20Eye%20Care%20Center!5e0!3m2!1sen!2sus!4v1751470040594!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Do you accept walk-ins?</h3>
+                    <p>While we welcome walk-ins when possible, we recommend scheduling an appointment to minimize wait times and ensure we can give you our full attention.</p>
+                    
+                    <h3>What insurance plans do you accept?</h3>
+                    <p>We accept most major vision insurance plans, including VSP, EyeMed, Davis Vision, and many others. We also accept Medicare and Medicaid/AHCCCS for medical eye care. Please call to verify your specific plan.</p>
+                    
+                    <h3>How long does a comprehensive eye exam take?</h3>
+                    <p>A typical comprehensive eye exam takes about 45-60 minutes. This includes time for preliminary testing, the examination with the doctor, and discussing your results and options.</p>
+                    
+                    <h3>Do I need to bring anything to my appointment?</h3>
+                    <p>Please bring your insurance card, current eyeglasses or contacts, a list of current medications, and any relevant medical history. If you're a new patient, you can download and fill out our patient forms in advance.</p>
+                    
+                    <h3>Do you offer same-day glasses or contacts?</h3>
+                    <p>Yes! We have a large selection of frames and lenses available for same-day service. We also stock many contact lens brands and prescriptions for same-day pickup.</p>
+                    
+                    <h3>Can I schedule appointments for my whole family at once?</h3>
+                    <p>Absolutely! We provide eye care for the entire family, from young children to seniors. We can often schedule multiple family members on the same day for your convenience.</p>
+                </div>
+                
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?w=600&h=600&fit=crop" alt="Eye Exam">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section bg-light">
+        <div class="container text-center">
+            <h2 class="section-title">Ready to Experience Better Vision?</h2>
+            <p class="section-description">Schedule your appointment today and discover why thousands of Phoenix residents trust Arizona's Vision with their eye care needs.</p>
+            
+            <div class="mt-40">
+                <a href="tel:4807063937" class="btn btn-primary" style="margin-right: 20px;">
+                    <i class="fas fa-phone"></i> Call 480-706-3937
+                </a>
+                <a href="index.html#services" class="btn btn-secondary">View Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <img src="https://arizonasvision.com/wp-content/uploads/2024/11/Header.svg" alt="Arizona's Vision" class="footer-logo">
+                    <p>Arizona's Vision Eye Care Center has been protecting precious eyesight in Phoenix since 1994. We provide comprehensive eye care services with old-fashioned customer service.</p>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/Arizonasvision/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/AZVisionEyeCare" target="_blank" rel="noopener" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/arizonasvision/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.pinterest.com/DrMarkJPageOD" target="_blank" rel="noopener" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                        <a href="https://www.youtube.com/@ArizonasVisionPhoenix" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services/eye-exam.html">Eye Exam</a></li>
+                        <li><a href="services/dry-eyes-treatment.html">Dry Eyes Treatment</a></li>
+                        <li><a href="services/keratoconus-specialists.html">Keratoconus</a></li>
+                        <li><a href="services/lasik-eye-surgery.html">LASIK</a></li>
+                        <li><a href="services/pediatric-eye-exams.html">Pediatric Care</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 15215 S 48th St STE 180<br>Phoenix, AZ 85044</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:4807063937">480-706-3937</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:drpage@arizonasvision.com">drpage@arizonasvision.com</a></li>
+                        <li><i class="fas fa-clock"></i> Mon-Thu: 9AM-6PM<br>Fri: 8AM-5PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Arizona's Vision Eye Care Center. All rights reserved. | Celebrating 30 Years of Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
